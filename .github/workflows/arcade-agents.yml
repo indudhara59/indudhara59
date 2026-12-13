@@ -1,0 +1,55 @@
+name: Neural Arcade Agents
+
+on:
+  issues:
+    types: [opened]
+  schedule:
+    - cron: "23 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+  models: read
+
+# One run at a time so state commits never race. Each run handles every open
+# arcade issue, so a run that is skipped while another is queued loses nothing.
+concurrency:
+  group: neural-arcade
+  cancel-in-progress: false
+
+jobs:
+  agents:
+    if: github.event_name != 'issues' || github.event.issue.user.type != 'Bot'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Run agents
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python -m arcade run
+
+      - name: Commit README and agent state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md arcade/data
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git commit -m "chore(arcade): agents update"
+          for attempt in 1 2 3; do
+            git pull --rebase origin main && git push && exit 0
+            sleep $((attempt * 5))
+          done
+          exit 1

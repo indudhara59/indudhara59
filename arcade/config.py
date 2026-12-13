@@ -1,0 +1,49 @@
+"""Configuration loading."""
+
+from __future__ import annotations
+
+import json
+from dataclasses import dataclass, field
+from pathlib import Path
+
+PACKAGE_DIR = Path(__file__).resolve().parent
+REPO_DIR = PACKAGE_DIR.parent
+DEFAULT_CONFIG = PACKAGE_DIR / "config.json"
+
+
+@dataclass
+class Limits:
+    per_user_per_day: int = 5
+    global_per_day: int = 150
+    max_input_chars: int = 1500
+
+
+@dataclass
+class GuardSettings:
+    block_threshold: float = 0.75
+    review_threshold: float = 0.35
+
+
+@dataclass
+class Config:
+    enabled: bool = True
+    model: str = "openai/gpt-4o-mini"
+    owner: str = "indudhara59"
+    limits: Limits = field(default_factory=Limits)
+    guard: GuardSettings = field(default_factory=GuardSettings)
+    agents: dict[str, bool] = field(default_factory=dict)
+
+    def agent_enabled(self, key: str) -> bool:
+        return self.enabled and self.agents.get(key, False)
+
+
+def load_config(path: Path = DEFAULT_CONFIG) -> Config:
+    raw = json.loads(path.read_text(encoding="utf-8"))
+    return Config(
+        enabled=bool(raw.get("enabled", True)),
+        model=str(raw.get("model", "openai/gpt-4o-mini")),
+        owner=str(raw.get("owner", "indudhara59")),
+        limits=Limits(**raw.get("limits", {})),
+        guard=GuardSettings(**raw.get("guard", {})),
+        agents={k: bool(v) for k, v in raw.get("agents", {}).items()},
+    )
