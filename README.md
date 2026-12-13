@@ -2,577 +2,220 @@
 
 <img
   width="100%"
-  src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:030712,30:111827,65:312E81,100:7C3AED&text=INDUDHARA'S%20NEURAL%20ARCADE&fontColor=FFFFFF&fontSize=38&fontAlignY=38&desc=AI%20ENGINEER%20%E2%80%A2%20FULL-STACK%20DEVELOPER%20%E2%80%A2%20SYSTEM%20BUILDER&descAlignY=59&animation=fadeIn"
+  src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:030712,30:111827,65:312E81,100:7C3AED&text=INDUDHARA'S%20NEURAL%20ARCADE&fontColor=FFFFFF&fontSize=38&fontAlignY=38&desc=AI%20ENGINEER%20%E2%80%A2%20LLM%20SECURITY%20%E2%80%A2%20FULL-STACK&descAlignY=58&animation=fadeIn"
   alt="Indudhara's Neural Arcade"
 />
 
 <img
-  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2200&pause=650&color=A78BFA&center=true&vCenter=true&width=900&height=65&lines=%5BSYSTEM%5D+PLAYER+INDUDHARA+CONNECTED;%5BAI+CORE%5D+MODELS+ARE+ONLINE;%5BBUILD%5D+GENERATING+INTELLIGENT+SYSTEMS;%5BQUEST%5D+SELECT+A+PROJECT+TO+BEGIN;%5BSTATUS%5D+WELCOME+TO+THE+NEURAL+ARCADE"
+  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2200&pause=650&color=A78BFA&center=true&vCenter=true&width=900&height=60&lines=%5BSYSTEM%5D+PLAYER+INDUDHARA+CONNECTED;%5BAGENTS%5D+FIVE+AI+AGENTS+LIVE+IN+THIS+README;%5BQUEST%5D+ASK+ONE+A+QUESTION+OR+FIGHT+THE+BOSS;%5BSTATUS%5D+WELCOME+TO+THE+NEURAL+ARCADE"
   alt="Animated introduction"
 />
 
 <br>
 
-<a href="https://i59.vercel.app/">
-  <img
-    src="https://img.shields.io/badge/LAUNCH_PORTFOLIO-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"
-    alt="Launch portfolio"
-  />
-</a>
-
-<a href="https://github.com/indudhara59?tab=repositories">
-  <img
-    src="https://img.shields.io/badge/BROWSE_PROJECTS-2563EB?style=for-the-badge&logo=github&logoColor=white"
-    alt="Browse repositories"
-  />
-</a>
-
-<br><br>
-
-<img
-  src="https://komarev.com/ghpvc/?username=indudhara59&label=ARCADE+VISITORS&color=7C3AED&style=for-the-badge"
-  alt="Profile visitors"
-/>
-
-<img
-  src="https://img.shields.io/github/followers/indudhara59?label=PARTY+MEMBERS&style=for-the-badge&color=2563EB"
-  alt="GitHub followers"
-/>
-
-<img
-  src="https://img.shields.io/github/stars/indudhara59?affiliations=OWNER&label=POWER+STARS&style=for-the-badge&color=F59E0B"
-  alt="GitHub stars"
-/>
+<a href="https://i59.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-i59.vercel.app-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://github.com/indudhara59?tab=repositories"><img src="https://img.shields.io/badge/ALL_PROJECTS-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="All repositories"/></a>
+<img src="https://img.shields.io/github/followers/indudhara59?label=FOLLOWERS&style=for-the-badge&color=0EA5E9" alt="GitHub followers"/>
 
 </div>
 
 ---
 
-# 🧬 Player Core
+## 👋 In one screen
+
+I'm **Indudhara Swamy Vivekananda**, a Master's student in Paderborn, Germany. I build **AI systems that are safe to put in front of real users**, and the full-stack products around them.
+
+| | |
+|---|---|
+| 🧠 **Focus** | LLM applications & agents · LLM security · explainable ML · program analysis |
+| 🛠️ **Ships with** | Python · TypeScript · Next.js · React · FastAPI · PyTorch · MongoDB · Docker |
+| 🔭 **Right now** | Hardening an LLM security gateway and building a 3D open-world browser game of Paderborn |
+| 🎮 **Try this** | The README is playable — talk to the AI agents below |
+
+---
+
+## 🕹️ Arcade Agents
+
+<!-- ARCADE:AGENTS:START -->
+```text
+[BOOT] Neural Arcade agent grid ............ initialising
+[BOOT] Aegis Guard (input firewall) ........ pending
+[BOOT] Ask Indu-AI (AI twin) ............... pending
+[BOOT] Boss Raid Game Master ............... pending
+[BOOT] Code Council (multi-agent) .......... pending
+[BOOT] Dev-Log writer ...................... pending
+```
+<!-- ARCADE:AGENTS:END -->
+
+---
+
+## 🚀 Featured Projects
 
 <table>
 <tr>
-<td width="55%" valign="top">
+<td width="50%" valign="top">
 
-## Identity Matrix
+### 🏙️ Pader City
+A 3D open-world game of Paderborn's city centre that runs in the browser: 9,000+ real buildings from open geodata, AI traffic and pedestrians, day/night, weather and missions.
 
-```yaml
-player:
-  name: Indudhara Swamy Vivekananda
-  username: indudhara59
-  location: Germany
-  status: Online
+`TypeScript` · `Three.js` · `Rapier physics` · `Open geodata`
 
-classes:
-  primary: AI and Machine Learning Developer
-  secondary: Full-Stack Software Engineer
-
-specializations:
-  - Artificial Intelligence
-  - Machine Learning
-  - Healthcare Technology
-  - Software Architecture
-  - Program Analysis
-  - Interactive Web Applications
-```
+<a href="https://pader-city.vercel.app"><img src="https://img.shields.io/badge/PLAY_LIVE-0284C7?style=flat-square&logo=vercel&logoColor=white" alt="Play Pader City"/></a>
+<a href="https://github.com/indudhara59/pader-city"><img src="https://img.shields.io/badge/SOURCE-181717?style=flat-square&logo=github&logoColor=white" alt="Pader City source"/></a>
 
 </td>
+<td width="50%" valign="top">
 
-<td width="45%" valign="top">
+### 🛡️ Aegis LLM Gateway
+A security and audit gateway for LLM apps. It sits between an app and the model provider: prompt-injection guard, PII pseudonymisation with format-preserving encryption, policy engine and a tamper-evident audit log for EU AI Act evidence.
 
-## System Power
+`Python` · `FastAPI` · `LLM security` · `Docker` · `CI`
 
-```text
-AI ENGINE          ████████████████░░  88%
-FULL-STACK CORE    █████████████████░  92%
-ML PROCESSOR       ████████████████░░  86%
-ARCHITECTURE RADAR ███████████████░░░  80%
-DEBUGGING SHIELD   ██████████████████  98%
-COFFEE REACTOR     ██████████████████ 100%
-```
+<a href="https://github.com/indudhara59/aegis-llm-gateway"><img src="https://img.shields.io/badge/SOURCE-181717?style=flat-square&logo=github&logoColor=white" alt="Aegis source"/></a>
 
 </td>
 </tr>
-</table>
-
----
-
-# 🛠️ Equipped Technology
-
-<div align="center">
-
-### Languages
-
-<img
-  src="https://skillicons.dev/icons?i=python,ts,js,java,r,html,css"
-  alt="Programming languages"
-/>
-
-### Frameworks and AI
-
-<img
-  src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,pytorch,tensorflow,tailwind"
-  alt="Frameworks and AI tools"
-/>
-
-### Data, Cloud and Development
-
-<img
-  src="https://skillicons.dev/icons?i=mongodb,postgres,supabase,firebase,docker,git,github,vercel,linux,vscode"
-  alt="Databases, cloud and development tools"
-/>
-
-</div>
-
----
-
-# 🕹️ Project Selection Screen
-
-<table>
 <tr>
 <td width="50%" valign="top">
 
-## 🩺 MediCheck AI
+### 🩺 MediCheck AI
+An explainable symptom-triage platform: deterministic emergency rules that override ML, calibrated confidence with abstention, clinician review and medication-safety checks.
 
-```text
-GAME MODE   : Healthcare Intelligence
-DIFFICULTY  : Legendary
-FINAL BOSS  : Unsafe Medical Predictions
-STATUS      : In Development
-```
+`Next.js` · `TypeScript` · `Machine Learning` · `MongoDB` · `Playwright`
 
-An explainable virtual health-checkup and symptom-triage platform built around supervised machine learning, emergency detection, confidence handling, authentication, MongoDB and clinician review.
-
-**Technology**
-
-`Next.js` · `TypeScript` · `Python` · `MongoDB` · `Machine Learning`
-
-<br>
-
-<a href="https://github.com/indudhara59/medicheck-ai">
-  <img
-    src="https://img.shields.io/badge/START_MISSION-MEDICHECK_AI-DC2626?style=for-the-badge&logo=github&logoColor=white"
-    alt="Open MediCheck AI"
-  />
-</a>
+<a href="https://github.com/indudhara59/medicheck-ai"><img src="https://img.shields.io/badge/SOURCE-181717?style=flat-square&logo=github&logoColor=white" alt="MediCheck AI source"/></a>
 
 </td>
-
 <td width="50%" valign="top">
 
-## 🧠 DSARP
-
-```text
-GAME MODE   : Software Architecture
-DIFFICULTY  : Legendary
-FINAL BOSS  : Architectural Smells
-STATUS      : Research Complete
-```
-
-A transformer-assisted software-refactoring recommendation system combining architecture analysis, interpretable ranking, learning-to-rank, HPC execution and grounded LLM validation.
-
-**Technology**
+### 🧠 DSARP
+Transformer-assisted software-refactoring recommendations: architecture-smell analysis, learning-to-rank (LambdaMART), HPC execution and grounded LLM validation.
 
 `Python` · `Transformers` · `LambdaMART` · `HPC` · `LLMs`
 
-<br>
-
-<a href="https://github.com/indudhara59/dsarp-transformer-refactoring-Public">
-  <img
-    src="https://img.shields.io/badge/START_MISSION-DSARP-7C3AED?style=for-the-badge&logo=github&logoColor=white"
-    alt="Open DSARP"
-  />
-</a>
+<a href="https://dsarp-explanation.vercel.app"><img src="https://img.shields.io/badge/EXPLAINER-0284C7?style=flat-square&logo=vercel&logoColor=white" alt="DSARP explainer"/></a>
+<a href="https://github.com/indudhara59/dsarp-transformer-refactoring-Public"><img src="https://img.shields.io/badge/SOURCE-181717?style=flat-square&logo=github&logoColor=white" alt="DSARP source"/></a>
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
-## 🤖 Digital Tamagotchi
+### 🗺️ CodeAtlas
+Open-source repository intelligence: explore any GitHub repo's versions, commits, pull requests and architecture, then understand the code with AI.
 
-```text
-GAME MODE   : Autonomous Agents
-DIFFICULTY  : Epic
-FINAL BOSS  : Survival Decisions
-STATUS      : Active
-```
+`TypeScript` · `Next.js` · `Zod` · `GitHub API` · `Playwright`
 
-A persistent digital ecosystem populated by autonomous creatures that move, interact and make decisions from their individual needs and internal states.
-
-**Technology**
-
-`Artificial Intelligence` · `Agent Simulation` · `Web Development`
-
-<br>
-
-<a href="https://github.com/indudhara59/Autonomous-Digital-Tamagotchi-">
-  <img
-    src="https://img.shields.io/badge/START_MISSION-TAMAGOTCHI-DB2777?style=for-the-badge&logo=github&logoColor=white"
-    alt="Open Digital Tamagotchi"
-  />
-</a>
+<a href="https://codeatlas-flame.vercel.app"><img src="https://img.shields.io/badge/LIVE-0284C7?style=flat-square&logo=vercel&logoColor=white" alt="CodeAtlas live"/></a>
+<a href="https://github.com/indudhara59/codeatlas"><img src="https://img.shields.io/badge/SOURCE-181717?style=flat-square&logo=github&logoColor=white" alt="CodeAtlas source"/></a>
 
 </td>
-
 <td width="50%" valign="top">
 
-## ✅ DoIt
+### 🌙 Horizon404
+Compares lunar landing sites and dates by Sun and Earth visibility above the real terrain horizon.
 
-```text
-GAME MODE   : Productivity
-DIFFICULTY  : Epic
-FINAL BOSS  : Procrastination
-STATUS      : Deployed
-```
+`TypeScript` · `Geospatial` · `Data visualisation`
 
-A glassmorphic multi-user task-management application with animated interactions, task categories, deadlines and visual productivity analytics.
-
-**Technology**
-
-`React` · `TypeScript` · `Supabase` · `Framer Motion` · `Recharts`
-
-<br>
-
-<a href="https://github.com/indudhara59/Todo-List">
-  <img
-    src="https://img.shields.io/badge/VIEW_SOURCE-059669?style=for-the-badge&logo=github&logoColor=white"
-    alt="Open DoIt source"
-  />
-</a>
-
-<a href="https://itodo-list.vercel.app/">
-  <img
-    src="https://img.shields.io/badge/PLAY_LIVE-0284C7?style=for-the-badge&logo=vercel&logoColor=white"
-    alt="Open DoIt live"
-  />
-</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-## 🔗 Java Dependency Analyzer
-
-```text
-GAME MODE   : Static Program Analysis
-DIFFICULTY  : Rare
-FINAL BOSS  : Hidden Dependencies
-STATUS      : Completed
-```
-
-A static-analysis tool that discovers relationships among Java classes and methods and produces dependency information and graphs.
-
-**Technology**
-
-`Java` · `Static Analysis` · `Dependency Graphs`
-
-<br>
-
-<a href="https://github.com/indudhara59/java-dependency-analyzer">
-  <img
-    src="https://img.shields.io/badge/START_MISSION-JAVA_ANALYZER-F59E0B?style=for-the-badge&logo=github&logoColor=white"
-    alt="Open Java Dependency Analyzer"
-  />
-</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-## 💓 Bio-Pulse
-
-```text
-GAME MODE   : Digital Health
-DIFFICULTY  : Epic
-FINAL BOSS  : Delayed Intervention
-STATUS      : Prototype
-```
-
-An autonomous health-guardian concept based on telemetry, digital-twin ideas, preventive monitoring and circle-of-care coordination.
-
-**Technology**
-
-`Health Technology` · `Telemetry` · `Digital Twins` · `AI`
-
-<br>
-
-<a href="https://github.com/indudhara59/Bio-Pulse-Autonomous-Health-Guardian">
-  <img
-    src="https://img.shields.io/badge/START_MISSION-BIO--PULSE-E11D48?style=for-the-badge&logo=github&logoColor=white"
-    alt="Open Bio-Pulse"
-  />
-</a>
+<a href="https://horizon404.vercel.app"><img src="https://img.shields.io/badge/LIVE-0284C7?style=flat-square&logo=vercel&logoColor=white" alt="Horizon404 live"/></a>
+<a href="https://github.com/indudhara59/horizon404"><img src="https://img.shields.io/badge/SOURCE-181717?style=flat-square&logo=github&logoColor=white" alt="Horizon404 source"/></a>
 
 </td>
 </tr>
 </table>
 
----
-
-# 👾 Interactive Production Boss
-
 <details>
-<summary><b>🎮 Press START to enter the production server</b></summary>
+<summary><b>🗂️ More from the arcade</b></summary>
 
 <br>
 
-```text
-╔══════════════════════════════════════╗
-║        PRODUCTION SERVER 59          ║
-╠══════════════════════════════════════╣
-║ CONNECTION        : UNSTABLE         ║
-║ DEPLOYMENT        : FAILED           ║
-║ PLAYER HP         : 100              ║
-║ PRODUCTION BUG HP : 100              ║
-╚══════════════════════════════════════╝
-
-ERROR:
-Cannot read properties of undefined
-```
-
-Choose an attack.
-
-<details>
-<summary>🔥 Use Random Code Changes</summary>
-
-## 💀 Attack Failed
-
-The original error disappeared, but several new errors appeared.
-
-```text
-PLAYER HP         : 0
-PRODUCTION BUG HP : 145
-NEW BUGS          : 7
-ITEM RECEIVED     : Technical Debt
-```
-
-Return to the previous screen and select another attack.
-
-</details>
-
-<details>
-<summary>🖨️ Use Console Log Storm</summary>
-
-## ⚠️ Minor Damage
-
-You confirmed that a value is undefined.
-
-You also generated 286 competing log messages.
-
-```text
-PLAYER HP         : 55
-PRODUCTION BUG HP : 82
-CONSOLE LOGS      : 286
-```
-
-<details>
-<summary>🔍 Inspect the stack trace</summary>
-
-You trace the failure to an API response containing a missing nested object.
-
-```text
-EXPERIENCE GAINED : +100
-SKILL UNLOCKED    : Root-Cause Analysis
-```
-
-</details>
-
-</details>
-
-<details>
-<summary>🧪 Use Regression Test</summary>
-
-# 🏆 Critical Hit
-
-You reproduce the exact failure, identify the missing fallback and create a test that prevents the bug from returning.
-
-```text
-PLAYER HP         : 100
-PRODUCTION BUG HP : 0
-
-EXPERIENCE GAINED : +1000
-LEGENDARY ITEM    : Regression Test
-RANK UNLOCKED     : Production Guardian
-```
-
-### Mission completed
-
-Star one of my repositories to give the player `+10 XP`.
-
-</details>
+| Project | What it is | Links |
+|---|---|---|
+| 🤖 AI Agent Library | Reusable AI agents, skills, tools and multi-agent patterns | [source](https://github.com/indudhara59/ai-agent-library) |
+| 📋 ApplyTrack | Job-application tracker with Next.js, MongoDB and Google OAuth | [live](https://applytrack-two.vercel.app) · [source](https://github.com/indudhara59/applytrack) |
+| 🔗 Java Dependency Analyzer | Static analysis of class and method dependencies with graphs | [source](https://github.com/indudhara59/java-dependency-analyzer) |
+| 🐣 Digital Tamagotchi | Autonomous agents that live, move and decide in a 2D world | [source](https://github.com/indudhara59/Autonomous-Digital-Tamagotchi-) |
+| ✅ DoIt | Multi-user task manager with Supabase and productivity analytics | [live](https://itodo-list.vercel.app) · [source](https://github.com/indudhara59/Todo-List) |
+| 💬 NVIDIA Chat | Open-source chat interface for the Nemotron API | [live](https://nvidia-chat.vercel.app) · [source](https://github.com/indudhara59/NVIDIA-Chat) |
+| 🖥️ Browser OS | A desktop operating system that runs in the browser | [live](https://induos.vercel.app/) · [source](https://github.com/indudhara59/Browser_Based_OS) |
 
 </details>
 
 ---
 
-# 🌃 3D Contribution Megacity
+## 🛠️ Equipped Technology
 
 <div align="center">
 
-<img
-  src="./profile-3d-contrib/profile-night-rainbow.svg"
-  width="100%"
-  alt="Three-dimensional GitHub contribution city"
-/>
-
-```text
-Every contribution constructs another building inside the Neural Arcade.
-```
+<img src="https://skillicons.dev/icons?i=python,ts,js,java,r,html,css" alt="Languages"/>
+<br>
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,pytorch,tensorflow,threejs,tailwind" alt="Frameworks and AI"/>
+<br>
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,supabase,firebase,docker,githubactions,git,vercel,linux" alt="Data, cloud and tooling"/>
 
 </div>
 
 ---
 
-# 🐍 Dark Contribution Snake
+## 📜 Mission Log
+
+<!-- ARCADE:DEVLOG:START -->
+```text
+[ONLINE]  Building an LLM security gateway with an EU AI Act audit trail
+[ONLINE]  Recreating Paderborn as a 3D open world in the browser
+[ONLINE]  Researching transformer-assisted software refactoring
+[LOADING] AI agents for this README
+```
+<!-- ARCADE:DEVLOG:END -->
+
+---
+
+## 🌃 Contribution World
 
 <div align="center">
 
-<img
-  src="https://raw.githubusercontent.com/indudhara59/indudhara59/output/github-contribution-grid-snake-dark.svg"
-  width="100%"
-  alt="Animated dark contribution snake"
-/>
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="Three-dimensional GitHub contribution city"/>
+
+<img src="https://raw.githubusercontent.com/indudhara59/indudhara59/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake"/>
 
 </div>
 
 ---
 
-# 📊 Live Player Telemetry
+## 📊 Telemetry
 
+<!-- ARCADE:STATS:START -->
 <div align="center">
 
-<img
-  width="49%"
-  src="https://github-readme-stats.vercel.app/api?username=indudhara59&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&bg_color=0D1117"
-  alt="GitHub statistics"
-/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=indudhara59&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&bg_color=0D1117" alt="GitHub statistics"/>
+<img width="49%" src="https://streak-stats.demolab.com?user=indudhara59&theme=tokyonight&hide_border=true&background=0D1117" alt="Contribution streak"/>
 
-<img
-  width="49%"
-  src="https://streak-stats.demolab.com?user=indudhara59&theme=tokyonight&hide_border=true&background=0D1117"
-  alt="GitHub contribution streak"
-/>
+</div>
+<!-- ARCADE:STATS:END -->
+
+---
+
+<details>
+<summary><b>🔐 Hidden chamber</b></summary>
 
 <br>
-
-<img
-  width="49%"
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=indudhara59&layout=compact&theme=tokyonight&hide_border=true&langs_count=10&bg_color=0D1117"
-  alt="Most used languages"
-/>
-
-<img
-  width="49%"
-  src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=indudhara59&theme=tokyonight&utcOffset=2"
-  alt="Productive coding time"
-/>
-
-</div>
-
----
-
-# ⚡ Experience Activity
-
-<div align="center">
-
-<img
-  width="100%"
-  src="https://github-readme-activity-graph.vercel.app/graph?username=indudhara59&bg_color=0D1117&color=A78BFA&line=7C3AED&point=38BDF8&area=true&hide_border=true"
-  alt="GitHub activity graph"
-/>
-
-</div>
-
----
-
-# 🏆 Achievement Cabinet
-
-<div align="center">
-
-<img
-  src="https://github-profile-trophy.vercel.app/?username=indudhara59&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&margin-h=8&row=1&column=7"
-  alt="GitHub trophies"
-/>
-
-</div>
-
----
-
-# 📜 Current Mission Log
-
-```text
-[ONLINE]  Building explainable artificial-intelligence systems
-[ONLINE]  Exploring transformer-assisted software engineering
-[ONLINE]  Developing interactive TypeScript applications
-[ONLINE]  Investigating program analysis and software architecture
-[ONLINE]  Prototyping intelligent healthcare technology
-[LOADING] New visual machine-learning experiences
-```
-
----
-
-<details>
-<summary><b>🔐 Open the hidden achievement chamber</b></summary>
-
-<br>
-
-<div align="center">
-
-# 🌟 Hidden Achievement Unlocked
 
 ```text
 ACHIEVEMENT : Curious Explorer
 BONUS XP    : +59
 RARE ITEM   : Curiosity Key
 
-Great developers continue exploring
-after everyone else stops.
+Great developers keep exploring after everyone else stops.
 ```
-
-</div>
 
 </details>
 
----
-
 <div align="center">
 
-# 🤝 Multiplayer Lobby
+<br>
 
-<a href="https://i59.vercel.app/">
-  <img
-    src="https://img.shields.io/badge/PORTFOLIO-i59.vercel.app-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"
-    alt="Portfolio"
-  />
-</a>
+`> Progress saved. The Neural Arcade stays online.`
 
-<a href="https://github.com/indudhara59">
-  <img
-    src="https://img.shields.io/badge/GITHUB-indudhara59-181717?style=for-the-badge&logo=github&logoColor=white"
-    alt="GitHub profile"
-  />
-</a>
-
-<br><br>
-
-```text
-╔══════════════════════════════════════════════════════════════╗
-║  STAR A PROJECT       → GRANT THE PLAYER +10 XP             ║
-║  FOLLOW THE PROFILE   → JOIN THE MULTIPLAYER PARTY          ║
-║  RETURN LATER         → DISCOVER NEW MISSIONS               ║
-╚══════════════════════════════════════════════════════════════╝
-```
-
-### `> Progress saved. Neural Arcade connection remains active.`
-
-<img
-  width="100%"
-  src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:030712,30:111827,65:312E81,100:7C3AED"
-  alt="Footer"
-/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:030712,30:111827,65:312E81,100:7C3AED" alt=""/>
 
 </div>
