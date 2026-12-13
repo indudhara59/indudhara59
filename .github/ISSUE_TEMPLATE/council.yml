@@ -1,0 +1,18 @@
+name: "🧠 Summon the Code Council"
+description: Three AI engineers debate your coding question and agree on a verdict.
+title: "[council] "
+labels: ["arcade:council"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The **Code Council** is a multi-agent system: an **Architect** proposes an approach, a **Coder** implements it,
+        a **Security Critic** reviews the code, and a **Moderator** gives the final verdict. You'll see the whole debate as a comment.
+        Keep it to one focused question. Two sessions per player per day.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your coding question
+      placeholder: "e.g. How should I rate-limit a public API in FastAPI without Redis?"
+    validations:
+      required: true

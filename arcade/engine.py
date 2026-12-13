@@ -65,21 +65,27 @@ class Arcade:
             return None
         return next((a for a in self.agents if a.matches(issue)), None)
 
-    def _quota_ok(self, login: str) -> bool:
+    def _quota_ok(self, login: str, agent: Agent) -> int | None:
+        """Return None if the player may play, else the limit that was hit."""
         limits = self.ctx.config.limits
         if login == self.ctx.owner:
-            return True
+            return None
         day = self.quota.get(self.ctx.today, {})
-        return (day.get("_total", 0) < limits.global_per_day
-                and day.get(login.lower(), 0) < limits.per_user_per_day)
+        if day.get("_total", 0) >= limits.global_per_day:
+            return limits.global_per_day
+        if day.get(login.lower(), 0) >= limits.per_user_per_day:
+            return limits.per_user_per_day
+        if agent.daily_limit is not None and day.get(f"{login.lower()}:{agent.key}", 0) >= agent.daily_limit:
+            return agent.daily_limit
+        return None
 
-    def _count(self, login: str) -> None:
+    def _count(self, login: str, agent: Agent) -> None:
         today = self.ctx.today
         for stale in [d for d in self.quota if d != today]:
             del self.quota[stale]
         day = self.quota.setdefault(today, {})
-        day["_total"] = day.get("_total", 0) + 1
-        day[login.lower()] = day.get(login.lower(), 0) + 1
+        for key in ("_total", login.lower(), f"{login.lower()}:{agent.key}"):
+            day[key] = day.get(key, 0) + 1
 
     def process(self, issue: Issue) -> str:
         agent = self.route(issue)
@@ -88,10 +94,11 @@ class Arcade:
         gh = self.ctx.gh
         labels = sorted(set(issue.labels) | {agent.label})
 
-        if not self._quota_ok(issue.login):
+        limit = self._quota_ok(issue.login, agent)
+        if limit is not None:
             gh.comment(issue.number, self._footer(agent,
-                "⏳ **Daily play limit reached.** The arcade runs on a free AI quota, so every "
-                f"player gets {self.ctx.config.limits.per_user_per_day} turns a day. Come back tomorrow!"))
+                "⏳ **Daily play limit reached.** The arcade runs on a free AI quota, so turns are "
+                f"limited (this one: {limit} a day). Come back tomorrow!"))
             gh.close(issue.number, "not_planned", labels + ["arcade:limit"])
             return "limited"
 
@@ -103,7 +110,7 @@ class Arcade:
             max_chars=cfg.limits.max_input_chars,
         )
         self._record_guard(agent, verdict)
-        self._count(issue.login)
+        self._count(issue.login, agent)
 
         if not verdict.allowed:
             gh.comment(issue.number, self._footer(agent,
