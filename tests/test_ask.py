@@ -54,3 +54,33 @@ class AskTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class RankingTests(unittest.TestCase):
+    def test_profile_beats_repo_blurb(self):
+        from arcade.retrieval import repo_chunks
+        chunks = load_profile() + repo_chunks(REPOS)
+        self.assertEqual(search("What is Pader City built with?", chunks)[0].title, "Pader City")
+
+
+class LLMTests(unittest.TestCase):
+    def test_non_json_body_is_unavailable(self):
+        import io
+        import unittest.mock as mock
+        from arcade.llm import LLM, LLMUnavailable
+
+        class Resp(io.BytesIO):
+            status = 200
+            headers = {"Content-Type": "text/plain"}
+            def __enter__(self): return self
+            def __exit__(self, *a): return False
+
+        llm = LLM("m", token="k", retries=1)
+        with mock.patch("urllib.request.urlopen", return_value=Resp(b"OK\r\n")):
+            with self.assertRaises(LLMUnavailable):
+                llm.chat("s", "u")
+
+    def test_no_key_is_unavailable(self):
+        from arcade.llm import LLM, LLMUnavailable
+        with self.assertRaises(LLMUnavailable):
+            LLM("m", token="").chat("s", "u")

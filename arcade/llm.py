@@ -1,7 +1,8 @@
-"""Client for the GitHub Models inference API (OpenAI-compatible).
+"""Client for any OpenAI-compatible chat-completions API (Groq by default).
 
-Inside GitHub Actions the built-in GITHUB_TOKEN works as the key when the
-workflow grants `models: read`, so no extra secret is needed.
+The API key comes from an environment variable (a GitHub Actions secret). With
+no key the client reports itself unavailable and every agent falls back to its
+deterministic offline answer.
 """
 
 from __future__ import annotations
@@ -14,7 +15,7 @@ import time
 import urllib.error
 import urllib.request
 
-ENDPOINT = "https://models.github.ai/inference/chat/completions"
+ENDPOINT = "https://api.groq.com/openai/v1/chat/completions"
 
 log = logging.getLogger("arcade.llm")
 
@@ -27,7 +28,7 @@ class LLM:
     def __init__(self, model: str, token: str | None = None, endpoint: str = ENDPOINT,
                  retries: int = 3, timeout: int = 60) -> None:
         self.model = model
-        self.token = token if token is not None else os.environ.get("GITHUB_TOKEN", "")
+        self.token = token if token is not None else os.environ.get("GROQ_API_KEY", "")
         self.endpoint = endpoint
         self.retries = retries
         self.timeout = timeout
@@ -47,6 +48,7 @@ class LLM:
                 "Authorization": f"Bearer {self.token}",
                 "Content-Type": "application/json",
                 "Accept": "application/json",
+                "User-Agent": "neural-arcade",
             })
             try:
                 with urllib.request.urlopen(req, timeout=self.timeout) as resp:
@@ -54,10 +56,10 @@ class LLM:
                     status, ctype = resp.status, resp.headers.get("Content-Type", "")
                 try:
                     data = json.loads(raw)
-                except json.JSONDecodeError:
+                except json.JSONDecodeError as err:
                     log.warning("model returned non-JSON (HTTP %s, %s, %d bytes): %r",
                                 status, ctype, len(raw), raw[:300])
-                    raise
+                    raise LLMUnavailable("non-JSON response") from err
                 self.calls += 1
                 return data
             except urllib.error.HTTPError as err:
