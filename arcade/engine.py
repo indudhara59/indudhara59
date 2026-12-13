@@ -179,7 +179,7 @@ class Arcade:
         for ticker in self.tickers:
             extra = getattr(ticker, "render_blocks", None)
             if extra:
-                for name, content in extra().items():
+                for name, content in extra(self.readme_path.parent).items():
                     updated = replace_block(updated, name, content)
         if updated != document:
             self.readme_path.write_text(updated, encoding="utf-8")
