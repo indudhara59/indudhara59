@@ -1,0 +1,18 @@
+name: "🤖 Ask Indu-AI"
+description: Ask my AI twin anything about my projects, skills or work.
+title: "[ask] "
+labels: ["arcade:ask"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Ask Indu-AI** answers from my public projects and a profile I've approved, so it won't make things up.
+        Write your question below and submit. The answer appears here as a comment in about a minute.
+        *Messages are screened by Aegis Guard. Prompt-injection attempts are welcome, and they get counted.* 🛡️
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      placeholder: "e.g. What is Pader City built with? Is Indudhara open to Werkstudent roles?"
+    validations:
+      required: true

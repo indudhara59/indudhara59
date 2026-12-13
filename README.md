@@ -39,6 +39,7 @@ I'm **Indudhara Swamy Vivekananda**, a Master's student in Paderborn, Germany. I
 <!-- ARCADE:AGENTS:START -->
 | Agent | What it does | Talk to it |
 |---|---|---|
+| 🤖 **Ask Indu-AI** | My AI twin. Ask about my projects, stack or whether I'm open to work | <a href="https://github.com/indudhara59/indudhara59/issues/new?template=ask.yml"><img src="https://img.shields.io/badge/ASK-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Open Ask Indu-AI"/></a> |
 | 🛡️ **Aegis Guard** | Screens every message for prompt injection, jailbreaks and secret-extraction before any agent sees it | always on |
 
 ```text
@@ -47,9 +48,8 @@ I'm **Indudhara Swamy Vivekananda**, a Master's student in Paderborn, Germany. I
 
 <sub>Click a button → a GitHub issue opens with a short form → submit it → an agent replies on the issue in about a minute and this README updates itself.</sub>
 
-```text
-[BOOT] Agents are coming online stage by stage...
-```
+### 🤖 Ask Indu-AI · 0 questions answered
+> No questions yet. Be the first player to ask something!
 <!-- ARCADE:AGENTS:END -->
 
 ---
