@@ -186,7 +186,6 @@ Compares lunar landing sites and dates by Sun and Earth visibility above the rea
 
 <!-- ARCADE:DEVLOG:START -->
 ```text
-[SHIPPED] Agentic-AI-Lab2: 7 commits this week
 [SHIPPED] pader-city: 8 commits this week
 ```
 <sub>📰 Written by the Dev-Log agent from my public commits · last update 2026-12-13</sub>
