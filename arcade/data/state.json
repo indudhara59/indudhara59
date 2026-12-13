@@ -5,14 +5,6 @@
     "repos": [
       {
         "description": null,
-        "homepage": null,
-        "html_url": "https://github.com/indudhara59/Agentic-AI-Lab2",
-        "language": "Python",
-        "name": "Agentic-AI-Lab2",
-        "pushed_at": "2026-12-12T18:16:32Z"
-      },
-      {
-        "description": null,
         "homepage": "https://pader-city.vercel.app",
         "html_url": "https://github.com/indudhara59/pader-city",
         "language": "TypeScript",
@@ -26,14 +18,6 @@
         "language": "JavaScript",
         "name": "Travelzzz",
         "pushed_at": "2026-12-03T20:12:55Z"
-      },
-      {
-        "description": null,
-        "homepage": null,
-        "html_url": "https://github.com/indudhara59/Travlez",
-        "language": "HTML",
-        "name": "Travlez",
-        "pushed_at": "2026-12-03T19:08:08Z"
       },
       {
         "description": "An open-source collection of reusable AI agents, skills, tools, and multi-agent workflows for personal and professional automation.",
@@ -52,44 +36,12 @@
         "pushed_at": "2026-12-01T21:12:52Z"
       },
       {
-        "description": null,
-        "homepage": null,
-        "html_url": "https://github.com/indudhara59/aegis-llm-gateway",
-        "language": "Python",
-        "name": "aegis-llm-gateway",
-        "pushed_at": "2026-11-26T00:47:11Z"
-      },
-      {
         "description": "Compare lunar landing sites and dates by Sun & Earth visibility above the real terrain horizon — NASA Space Apps 2026.",
         "homepage": "https://horizon404.vercel.app",
         "html_url": "https://github.com/indudhara59/horizon404",
         "language": "TypeScript",
         "name": "horizon404",
         "pushed_at": "2026-11-15T11:27:17Z"
-      },
-      {
-        "description": null,
-        "homepage": null,
-        "html_url": "https://github.com/indudhara59/Smell-Detection",
-        "language": "TypeScript",
-        "name": "Smell-Detection",
-        "pushed_at": "2026-10-19T12:33:35Z"
-      },
-      {
-        "description": null,
-        "homepage": null,
-        "html_url": "https://github.com/indudhara59/Agentic-AI",
-        "language": "Python",
-        "name": "Agentic-AI",
-        "pushed_at": "2026-10-12T10:35:40Z"
-      },
-      {
-        "description": null,
-        "homepage": null,
-        "html_url": "https://github.com/indudhara59/DSARP-OpenRewrite",
-        "language": null,
-        "name": "DSARP-OpenRewrite",
-        "pushed_at": "2026-09-15T09:05:07Z"
       },
       {
         "description": "Open-source AI-powered repository intelligence platform for exploring code, commits, pull requests, issues, architecture, and version history with grounded AI explanations.",
@@ -132,14 +84,6 @@
         "pushed_at": "2026-09-04T18:38:19Z"
       },
       {
-        "description": null,
-        "homepage": null,
-        "html_url": "https://github.com/indudhara59/Public-Transport-Deplay-Analytics",
-        "language": null,
-        "name": "Public-Transport-Deplay-Analytics",
-        "pushed_at": "2026-09-03T19:43:34Z"
-      },
-      {
         "description": "A collaborative, browser-based design canvas inspired by Figma — drag-and-drop shapes, text, and images on an infinite zoomable canvas, built with React, Konva, Node.js, and MongoDB.",
         "homepage": null,
         "html_url": "https://github.com/indudhara59/canvasforge",
@@ -162,14 +106,6 @@
         "language": "TypeScript",
         "name": "NVIDIA-Chat",
         "pushed_at": "2026-08-08T10:38:08Z"
-      },
-      {
-        "description": null,
-        "homepage": null,
-        "html_url": "https://github.com/indudhara59/dsarp_openrewrite_updated",
-        "language": "Python",
-        "name": "dsarp_openrewrite_updated",
-        "pushed_at": "2026-08-02T14:23:32Z"
       },
       {
         "description": "This repository will demonstrate the complete workflow from intentionally introduced architectural smells to detection, ranked refactoring recommendations, OpenRewrite recipe generation, automated refactoring, before/after evaluation, and visualization through a Vercel-hosted dashboard.",
@@ -228,14 +164,6 @@
         "pushed_at": "2026-07-12T11:33:01Z"
       },
       {
-        "description": null,
-        "homepage": null,
-        "html_url": "https://github.com/indudhara59/Blogging-app",
-        "language": "TypeScript",
-        "name": "Blogging-app",
-        "pushed_at": "2026-07-12T08:31:10Z"
-      },
-      {
         "description": "Experiments and examples exploring SootUp for Java program analysis and call graph generation.",
         "homepage": null,
         "html_url": "https://github.com/indudhara59/sootup-experiments",
@@ -250,30 +178,6 @@
         "language": "Java",
         "name": "java-dependency-analyzer",
         "pushed_at": "2026-07-06T23:25:56Z"
-      },
-      {
-        "description": null,
-        "homepage": null,
-        "html_url": "https://github.com/indudhara59/iblogs",
-        "language": null,
-        "name": "iblogs",
-        "pushed_at": "2026-07-06T08:20:59Z"
-      },
-      {
-        "description": null,
-        "homepage": null,
-        "html_url": "https://github.com/indudhara59/Unsupervised-Learning-and-Evolutionary-Optimisation-Using-R",
-        "language": "TeX",
-        "name": "Unsupervised-Learning-and-Evolutionary-Optimisation-Using-R",
-        "pushed_at": "2026-07-05T19:42:03Z"
-      },
-      {
-        "description": null,
-        "homepage": null,
-        "html_url": "https://github.com/indudhara59/DDI",
-        "language": null,
-        "name": "DDI",
-        "pushed_at": "2026-06-26T19:39:27Z"
       },
       {
         "description": "Java-based tool for generating method-level control flow graphs from Java source code.",
@@ -306,14 +210,6 @@
         "language": "TypeScript",
         "name": "Bussiness_Online",
         "pushed_at": "2026-05-27T12:25:42Z"
-      },
-      {
-        "description": null,
-        "homepage": null,
-        "html_url": "https://github.com/indudhara59/Sample_Prototype",
-        "language": "JavaScript",
-        "name": "Sample_Prototype",
-        "pushed_at": "2026-05-26T22:56:20Z"
       },
       {
         "description": null,
@@ -365,30 +261,6 @@
       },
       {
         "description": null,
-        "homepage": null,
-        "html_url": "https://github.com/indudhara59/4106839_Indudhara_Swamy_Vivekananda_DS4SE",
-        "language": "Python",
-        "name": "4106839_Indudhara_Swamy_Vivekananda_DS4SE",
-        "pushed_at": "2026-04-20T15:09:25Z"
-      },
-      {
-        "description": null,
-        "homepage": null,
-        "html_url": "https://github.com/indudhara59/Python-Practise",
-        "language": "Python",
-        "name": "Python-Practise",
-        "pushed_at": "2026-04-19T12:50:13Z"
-      },
-      {
-        "description": null,
-        "homepage": null,
-        "html_url": "https://github.com/indudhara59/R-Collab",
-        "language": "Jupyter Notebook",
-        "name": "R-Collab",
-        "pushed_at": "2026-04-17T20:47:32Z"
-      },
-      {
-        "description": null,
         "homepage": "https://habit-tracker-six-sable.vercel.app",
         "html_url": "https://github.com/indudhara59/Habit-Tracker",
         "language": "TypeScript",
@@ -402,30 +274,6 @@
         "language": "JavaScript",
         "name": "collaborative-notes",
         "pushed_at": "2026-04-09T12:27:04Z"
-      },
-      {
-        "description": null,
-        "homepage": null,
-        "html_url": "https://github.com/indudhara59/Readme-Viewer",
-        "language": null,
-        "name": "Readme-Viewer",
-        "pushed_at": "2026-03-30T20:07:34Z"
-      },
-      {
-        "description": null,
-        "homepage": null,
-        "html_url": "https://github.com/indudhara59/R-Projects",
-        "language": "R",
-        "name": "R-Projects",
-        "pushed_at": "2026-03-30T20:01:21Z"
-      },
-      {
-        "description": null,
-        "homepage": null,
-        "html_url": "https://github.com/indudhara59/R-Language",
-        "language": "R",
-        "name": "R-Language",
-        "pushed_at": "2026-03-29T17:22:17Z"
       },
       {
         "description": "Wearables track data, but they don't act. If your heart rate spikes while you're sedentary, you just get a notification you might ignore..A \"Digital Twin\" that monitors live health telemetry and autonomously coordinates with your \"Circle of Care.\"",
@@ -452,14 +300,6 @@
         "pushed_at": "2026-03-26T10:32:23Z"
       },
       {
-        "description": null,
-        "homepage": null,
-        "html_url": "https://github.com/indudhara59/RAG",
-        "language": "CSS",
-        "name": "RAG",
-        "pushed_at": "2026-03-25T13:44:05Z"
-      },
-      {
         "description": "A Fully fledged TodoList for multiple users with Supabase as a backend",
         "homepage": "https://itodo-list.vercel.app",
         "html_url": "https://github.com/indudhara59/Todo-List",
@@ -467,12 +307,10 @@
         "name": "Todo-List",
         "pushed_at": "2026-03-24T23:31:54Z"
       }
-    ],
-    "repos_day": "2026-12-13"
+    ]
   },
   "council": {},
   "devlog": {
-    "day": "2026-12-13",
     "lines": [
       "[SHIPPED] Agentic-AI-Lab2: 7 commits this week",
       "[SHIPPED] pader-city: 8 commits this week"

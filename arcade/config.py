@@ -35,10 +35,15 @@ class Config:
     guard: GuardSettings = field(default_factory=GuardSettings)
     agents: dict[str, bool] = field(default_factory=dict)
     hidden_repos: list[str] = field(default_factory=list)
+    skip_undocumented_repos: bool = True
 
     def repo_visible(self, repo: dict) -> bool:
         hidden = {name.lower() for name in self.hidden_repos} | {self.owner.lower()}
-        return not repo.get("fork") and not repo.get("private") and str(repo.get("name", "")).lower() not in hidden
+        if repo.get("fork") or repo.get("private") or str(repo.get("name", "")).lower() in hidden:
+            return False
+        if self.skip_undocumented_repos and not (repo.get("description") or repo.get("homepage")):
+            return False
+        return True
 
     def agent_enabled(self, key: str) -> bool:
         return self.enabled and self.agents.get(key, False)
@@ -56,4 +61,5 @@ def load_config(path: Path = DEFAULT_CONFIG) -> Config:
         guard=GuardSettings(**raw.get("guard", {})),
         agents={k: bool(v) for k, v in raw.get("agents", {}).items()},
         hidden_repos=[str(r) for r in raw.get("hidden_repos", [])],
+        skip_undocumented_repos=bool(raw.get("skip_undocumented_repos", True)),
     )
