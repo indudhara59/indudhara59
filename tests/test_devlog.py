@@ -7,9 +7,9 @@ from fakes import FakeGitHub, FakeLLM, make_context, make_readme
 
 REPOS = [
     {"name": "pader-city", "full_name": "indudhara59/pader-city", "language": "TypeScript",
-     "stargazers_count": 3, "pushed_at": "2026-12-13T10:00:00Z", "fork": False},
+     "stargazers_count": 3, "description": "3D Paderborn", "pushed_at": "2026-12-13T10:00:00Z", "fork": False},
     {"name": "aegis-llm-gateway", "full_name": "indudhara59/aegis-llm-gateway", "language": "Python",
-     "stargazers_count": 1, "pushed_at": "2026-12-01T10:00:00Z", "fork": False},
+     "stargazers_count": 1, "description": "LLM gateway", "pushed_at": "2026-12-01T10:00:00Z", "fork": False},
     {"name": "old-fork", "full_name": "x/old-fork", "language": "C", "stargazers_count": 99,
      "pushed_at": "2026-12-13T10:00:00Z", "fork": True},
 ]

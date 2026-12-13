@@ -19,10 +19,6 @@
     "council": true,
     "devlog": true
   },
-  "hidden_repos": [
-    "checkingfromclaude",
-    "demoo",
-    "Induuu",
-    "Demo_Practise"
-  ]
+  "hidden_repos": [],
+  "skip_undocumented_repos": true
 }
