@@ -500,7 +500,8 @@
     "labels": [
       "aegis:blocked",
       "arcade:ask",
-      "arcade:limit"
+      "arcade:limit",
+      "arcade:raid"
     ]
   },
   "quota": {
@@ -508,5 +509,19 @@
       "_total": 1,
       "indudhara59": 1
     }
+  },
+  "raid": {
+    "boss": {
+      "defeated_by": null,
+      "error": "Cannot read properties of undefined (reading 'id')",
+      "hp": 1000,
+      "lore": "Two exceptions grow back for every one you catch.",
+      "max_hp": 1000,
+      "name": "Null Pointer Hydra",
+      "weakness": "testing",
+      "week": "2026-W50"
+    },
+    "damage": {},
+    "hits": []
   }
 }
