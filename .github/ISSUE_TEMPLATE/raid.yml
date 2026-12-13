@@ -1,0 +1,18 @@
+name: "⚔️ Attack the Boss"
+description: Fight this week's production-bug boss with your best debugging strategy.
+title: "[raid] "
+labels: ["arcade:raid"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Boss Raid**: every visitor fights the same boss. Check its name and symptom in the README.
+        Describe **how you would debug and fix it**. The Game Master AI scores your strategy:
+        careless hacks barely scratch it, solid engineering hits hard, and finding its hidden weakness lands a 💥 critical hit.
+  - type: textarea
+    id: attack
+    attributes:
+      label: Your attack
+      placeholder: "e.g. Reproduce it with a failing regression test, bisect the last releases to find the change, roll back behind a feature flag, then fix the root cause."
+    validations:
+      required: true
