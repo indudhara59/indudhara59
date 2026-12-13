@@ -40,17 +40,26 @@ def safe_comment(text: str, limit: int = 6000) -> str:
     return text[:limit].rstrip()
 
 
-def safe_inline(text: str, limit: int = 140) -> str:
-    """Single-line text for the README: no links, markup, mentions or tables."""
+def plain(text: str, limit: int = 140) -> str:
+    """Single line of plain text: no links, tags, secrets, backticks or newlines."""
     text = normalize(text)
     text = _URL.sub("link", text)
     text = _HTML_TAG.sub("", text)
-    text = redact_secrets(text)
+    text = redact_secrets(text).replace("`", "'")
     text = " ".join(text.split())
     if len(text) > limit:
         text = text[: limit - 1].rstrip() + "…"
-    text = _MD_SPECIAL.sub(r"\\\1", text)
-    return neutralize_mentions(text)
+    return text
+
+
+def escape_md(text: str) -> str:
+    """Escape Markdown so text renders literally (and cannot ping anyone)."""
+    return neutralize_mentions(_MD_SPECIAL.sub(r"\\\1", text))
+
+
+def safe_inline(text: str, limit: int = 140) -> str:
+    """Single-line text for the README: no links, markup, mentions or tables."""
+    return escape_md(plain(text, limit))
 
 
 def safe_block(text: str, limit: int = 900) -> str:

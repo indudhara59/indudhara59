@@ -3,9 +3,10 @@
 from __future__ import annotations
 
 from .ask import AskAgent
+from .raid import RaidAgent
 from .base import Agent, Context, Issue, Reply, Ticker
 
-AGENT_CLASSES: list[type[Agent]] = [AskAgent]
+AGENT_CLASSES: list[type[Agent]] = [AskAgent, RaidAgent]
 TICKER_CLASSES: list[type[Ticker]] = []
 
 __all__ = ["Agent", "Context", "Issue", "Reply", "Ticker", "AGENT_CLASSES", "TICKER_CLASSES"]
