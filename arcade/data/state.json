@@ -450,11 +450,29 @@
         "language": "Java",
         "name": "LeetCode-Solutions",
         "pushed_at": "2026-03-26T10:32:23Z"
+      },
+      {
+        "description": null,
+        "homepage": null,
+        "html_url": "https://github.com/indudhara59/RAG",
+        "language": "CSS",
+        "name": "RAG",
+        "pushed_at": "2026-03-25T13:44:05Z"
+      },
+      {
+        "description": "A Fully fledged TodoList for multiple users with Supabase as a backend",
+        "homepage": "https://itodo-list.vercel.app",
+        "html_url": "https://github.com/indudhara59/Todo-List",
+        "language": "TypeScript",
+        "name": "Todo-List",
+        "pushed_at": "2026-03-24T23:31:54Z"
       }
-    ]
+    ],
+    "repos_day": "2026-12-13"
   },
   "council": {},
   "devlog": {
+    "day": "2026-12-13",
     "lines": [
       "[SHIPPED] Agentic-AI-Lab2: 7 commits this week",
       "[SHIPPED] pader-city: 8 commits this week"
@@ -466,14 +484,14 @@
       ],
       "commits_week": 15,
       "languages": {
-        "CSS": 2,
         "HTML": 2,
         "Java": 6,
         "JavaScript": 9,
-        "Python": 9,
+        "Python": 7,
+        "R": 2,
         "TypeScript": 20
       },
-      "repos": 63,
+      "repos": 58,
       "stars": 0
     }
   },
