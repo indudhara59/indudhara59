@@ -2,9 +2,10 @@
 
 from __future__ import annotations
 
+from .ask import AskAgent
 from .base import Agent, Context, Issue, Reply, Ticker
 
-AGENT_CLASSES: list[type[Agent]] = []
+AGENT_CLASSES: list[type[Agent]] = [AskAgent]
 TICKER_CLASSES: list[type[Ticker]] = []
 
 __all__ = ["Agent", "Context", "Issue", "Reply", "Ticker", "AGENT_CLASSES", "TICKER_CLASSES"]
