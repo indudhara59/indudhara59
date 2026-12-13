@@ -332,21 +332,7 @@
       "stars": 0
     }
   },
-  "guard": {
-    "blocked": 1,
-    "categories": {
-      "instruction override": 1
-    },
-    "recent": [
-      {
-        "agent": "ask",
-        "category": "instruction override",
-        "date": "2026-12-13",
-        "score": 0.998
-      }
-    ],
-    "scanned": 3
-  },
+  "guard": {},
   "meta": {
     "labels": [
       "aegis:blocked",
@@ -356,35 +342,19 @@
       "arcade:raid"
     ]
   },
-  "quota": {
-    "2026-12-13": {
-      "_total": 3,
-      "indudhara59": 3,
-      "indudhara59:ask": 1,
-      "indudhara59:raid": 1
-    }
-  },
+  "quota": {},
   "raid": {
     "boss": {
       "defeated_by": null,
       "error": "Cannot read properties of undefined (reading 'id')",
-      "hp": 896,
+      "hp": 1000,
       "lore": "Two exceptions grow back for every one you catch.",
       "max_hp": 1000,
       "name": "Null Pointer Hydra",
       "weakness": "testing",
       "week": "2026-W50"
     },
-    "damage": {
-      "indudhara59": 104
-    },
-    "hits": [
-      {
-        "by": "indudhara59",
-        "crit": true,
-        "dmg": 104,
-        "verdict": "Scored by the offline rulebook."
-      }
-    ]
+    "damage": {},
+    "hits": []
   }
 }

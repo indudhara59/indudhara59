@@ -46,7 +46,7 @@ I'm **Indudhara Swamy Vivekananda**, a Master's student in Paderborn, Germany. I
 | 🛡️ **Aegis Guard** | Screens every message for prompt injection, jailbreaks and secret-extraction before any agent sees it | always on |
 
 ```text
-[AEGIS] status ONLINE   messages scanned     3   attacks blocked    1   model reviews    0
+[AEGIS] status ONLINE   messages scanned     0   attacks blocked    0   model reviews    0
 ```
 
 <sub>Click a button → a GitHub issue opens with a short form → submit it → an agent replies on the issue in about a minute and this README updates itself.</sub>
@@ -58,15 +58,9 @@ I'm **Indudhara Swamy Vivekananda**, a Master's student in Paderborn, Germany. I
 ```text
 BOSS    : Null Pointer Hydra
 SYMPTOM : Cannot read properties of undefined (reading 'id')
-███████████████████████████░░░  HP  896/1000
+██████████████████████████████  HP 1000/1000
 ```
 <sub>Two exceptions grow back for every one you catch.</sub>
-
-| | Raider | Damage |
-|---|---|---|
-| 🥇 | [indudhara59](https://github.com/indudhara59) | 104 |
-
-<sub>Latest hits: [indudhara59](https://github.com/indudhara59) −104 💥</sub>
 
 ### 🧠 Code Council · 0 sessions held
 > The council chamber is empty. Bring it a coding question!
