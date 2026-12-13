@@ -75,6 +75,7 @@ def search(query: str, chunks: list[Chunk], k: int = 6) -> list[Chunk]:
         if not counts:
             continue
         score = sum((1 + math.log(c)) * math.log(1 + n / df[t]) for t, c in counts.items())
-        scored.append((score / math.sqrt(len(words) + 5), chunk))
+        boost = 1.0 if chunk.source else 1.6  # approved profile facts beat repo blurbs
+        scored.append((boost * score / math.sqrt(len(words) + 5), chunk))
     scored.sort(key=lambda s: s[0], reverse=True)
     return [c for _, c in scored[:k]]

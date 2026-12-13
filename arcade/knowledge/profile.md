@@ -61,6 +61,6 @@ the code with AI. Next.js, TypeScript, Zod, Playwright.
 
 ## This README
 The profile README itself is an AI-agent system: visitors open GitHub issues,
-GitHub Actions runs Python agents that call GitHub Models, Aegis Guard screens every
+GitHub Actions runs Python agents that call an open LLM (Llama 3.3 on Groq), Aegis Guard screens every
 message, and the README redraws itself. Agents: Ask Indu-AI, Boss Raid Game Master,
 Code Council and the Dev-Log writer.

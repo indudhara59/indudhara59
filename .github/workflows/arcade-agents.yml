@@ -16,7 +16,6 @@ on:
 permissions:
   contents: write
   issues: write
-  models: read
 
 # One run at a time so state commits never race. Each run handles every open
 # arcade issue, so a run that is skipped while another is queued loses nothing.
@@ -42,6 +41,7 @@ jobs:
       - name: Run agents
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           COMMAND: ${{ inputs.command || 'run' }}
         run: python -m arcade "$COMMAND"
 

@@ -1,8 +1,9 @@
 # Neural Arcade — agent engine
 
-The AI agents on this profile run entirely on GitHub: issues are the chat
-window, GitHub Actions is the server, GitHub Models is the AI model and the
-repository is the database. No external services, keys or paid plans.
+The AI agents on this profile run on GitHub: issues are the chat window,
+GitHub Actions is the server and the repository is the database. The model is
+an open LLM on Groq's free tier, reached with one Actions secret
+(`GROQ_API_KEY`). No servers and no paid plans.
 
 ```
 Visitor clicks a button in README
@@ -13,7 +14,7 @@ Issue form ──► issues:opened ──► Neural Arcade workflow (python -m a
                                    ├─ 1. Router        title prefix / label → agent
                                    ├─ 2. Quota         per-player and global daily limits
                                    ├─ 3. Aegis Guard   rule scan + model second opinion
-                                   ├─ 4. Agent         GitHub Models (openai/gpt-4o-mini)
+                                   ├─ 4. Agent         Llama 3.3 70B on Groq (OpenAI-compatible API)
                                    ├─ 5. Output filter no images, mentions, secrets or markup
                                    ├─ 6. Reply         comment + close the issue
                                    └─ 7. Render        redraw README blocks, commit state
@@ -26,7 +27,7 @@ Issue form ──► issues:opened ──► Neural Arcade workflow (python -m a
 | `config.json` | Switches and limits. Set `"enabled": false` to pause every agent. |
 | `engine.py` | One run: ticks, routes issues, enforces quota, guards, replies, redraws. |
 | `guard.py` | Aegis Guard input firewall. |
-| `llm.py` | GitHub Models client with retries and JSON mode. |
+| `llm.py` | OpenAI-compatible model client with retries and JSON mode. |
 | `sanitize.py` | Makes untrusted text safe for comments and the README. |
 | `agents/` | One module per agent. |
 | `data/state.json` | Agent memory, counters and leaderboards (written by the workflow). |
@@ -44,10 +45,16 @@ Issue form ──► issues:opened ──► Neural Arcade workflow (python -m a
   the free model quota cannot be drained.
 - If the model is unavailable, every agent falls back to a deterministic answer.
 
+## Setup
+
+Add a repository secret named `GROQ_API_KEY` (Settings → Secrets and variables →
+Actions). Without it the agents still run, using their offline answers.
+
 ## Run locally
 
 ```bash
 python -m unittest discover -s tests   # tests, standard library only
 python -m arcade render                # redraw README blocks from state
-GITHUB_TOKEN=... GITHUB_REPOSITORY=indudhara59/indudhara59 python -m arcade run
+GROQ_API_KEY=... GITHUB_TOKEN=... GITHUB_REPOSITORY=indudhara59/indudhara59 python -m arcade run
+python -m arcade ping                  # check the model connection
 ```

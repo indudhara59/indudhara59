@@ -27,7 +27,9 @@ class GuardSettings:
 @dataclass
 class Config:
     enabled: bool = True
-    model: str = "openai/gpt-4o-mini"
+    model: str = "llama-3.3-70b-versatile"
+    endpoint: str = "https://api.groq.com/openai/v1/chat/completions"
+    api_key_env: str = "GROQ_API_KEY"
     owner: str = "indudhara59"
     limits: Limits = field(default_factory=Limits)
     guard: GuardSettings = field(default_factory=GuardSettings)
@@ -41,7 +43,9 @@ def load_config(path: Path = DEFAULT_CONFIG) -> Config:
     raw = json.loads(path.read_text(encoding="utf-8"))
     return Config(
         enabled=bool(raw.get("enabled", True)),
-        model=str(raw.get("model", "openai/gpt-4o-mini")),
+        model=str(raw.get("model", Config.model)),
+        endpoint=str(raw.get("endpoint", Config.endpoint)),
+        api_key_env=str(raw.get("api_key_env", Config.api_key_env)),
         owner=str(raw.get("owner", "indudhara59")),
         limits=Limits(**raw.get("limits", {})),
         guard=GuardSettings(**raw.get("guard", {})),
