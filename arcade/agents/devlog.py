@@ -44,14 +44,14 @@ class DevLogTicker(Ticker):
             return
         gh, owner = self.ctx.gh, self.ctx.owner
         try:
-            repos = [r for r in gh.user_repos(owner) if not r.get("fork") and not r.get("private")]
+            repos = [r for r in gh.user_repos(owner) if self.ctx.config.repo_visible(r)]
         except Exception as err:
             log.warning("devlog: cannot list repos (%s)", err)
             return
 
         since_dt = self.ctx.now - timedelta(days=7)
         since = since_dt.strftime("%Y-%m-%dT%H:%M:%SZ")
-        active = [r for r in repos if (r.get("pushed_at") or "") >= since and r.get("name") != owner][:6]
+        active = [r for r in repos if (r.get("pushed_at") or "") >= since][:6]
         commits: dict[str, list[str]] = {}
         for repo in active:
             try:

@@ -34,6 +34,11 @@ class Config:
     limits: Limits = field(default_factory=Limits)
     guard: GuardSettings = field(default_factory=GuardSettings)
     agents: dict[str, bool] = field(default_factory=dict)
+    hidden_repos: list[str] = field(default_factory=list)
+
+    def repo_visible(self, repo: dict) -> bool:
+        hidden = {name.lower() for name in self.hidden_repos} | {self.owner.lower()}
+        return not repo.get("fork") and not repo.get("private") and str(repo.get("name", "")).lower() not in hidden
 
     def agent_enabled(self, key: str) -> bool:
         return self.enabled and self.agents.get(key, False)
@@ -50,4 +55,5 @@ def load_config(path: Path = DEFAULT_CONFIG) -> Config:
         limits=Limits(**raw.get("limits", {})),
         guard=GuardSettings(**raw.get("guard", {})),
         agents={k: bool(v) for k, v in raw.get("agents", {}).items()},
+        hidden_repos=[str(r) for r in raw.get("hidden_repos", [])],
     )

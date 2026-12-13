@@ -18,5 +18,11 @@
     "raid": true,
     "council": true,
     "devlog": true
-  }
+  },
+  "hidden_repos": [
+    "checkingfromclaude",
+    "demoo",
+    "Induuu",
+    "Demo_Practise"
+  ]
 }

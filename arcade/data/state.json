@@ -70,22 +70,6 @@
       {
         "description": null,
         "homepage": null,
-        "html_url": "https://github.com/indudhara59/checkingfromclaude",
-        "language": "CSS",
-        "name": "checkingfromclaude",
-        "pushed_at": "2026-11-04T16:42:32Z"
-      },
-      {
-        "description": null,
-        "homepage": null,
-        "html_url": "https://github.com/indudhara59/demoo",
-        "language": null,
-        "name": "demoo",
-        "pushed_at": "2026-10-19T17:29:45Z"
-      },
-      {
-        "description": null,
-        "homepage": null,
         "html_url": "https://github.com/indudhara59/Smell-Detection",
         "language": "TypeScript",
         "name": "Smell-Detection",
@@ -98,14 +82,6 @@
         "language": "Python",
         "name": "Agentic-AI",
         "pushed_at": "2026-10-12T10:35:40Z"
-      },
-      {
-        "description": null,
-        "homepage": null,
-        "html_url": "https://github.com/indudhara59/Induuu",
-        "language": null,
-        "name": "Induuu",
-        "pushed_at": "2026-09-23T10:41:24Z"
       },
       {
         "description": null,
@@ -398,14 +374,6 @@
       {
         "description": null,
         "homepage": null,
-        "html_url": "https://github.com/indudhara59/Demo_Practise",
-        "language": "Python",
-        "name": "Demo_Practise",
-        "pushed_at": "2026-04-20T11:28:29Z"
-      },
-      {
-        "description": null,
-        "homepage": null,
         "html_url": "https://github.com/indudhara59/Python-Practise",
         "language": "Python",
         "name": "Python-Practise",
@@ -483,12 +451,10 @@
         "name": "LeetCode-Solutions",
         "pushed_at": "2026-03-26T10:32:23Z"
       }
-    ],
-    "repos_day": "2026-12-13"
+    ]
   },
   "council": {},
   "devlog": {
-    "day": "2026-12-13",
     "lines": [
       "[SHIPPED] Agentic-AI-Lab2: 7 commits this week",
       "[SHIPPED] pader-city: 8 commits this week"
