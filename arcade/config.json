@@ -1,0 +1,20 @@
+{
+  "enabled": true,
+  "model": "openai/gpt-4o-mini",
+  "owner": "indudhara59",
+  "limits": {
+    "per_user_per_day": 5,
+    "global_per_day": 150,
+    "max_input_chars": 1500
+  },
+  "guard": {
+    "block_threshold": 0.75,
+    "review_threshold": 0.35
+  },
+  "agents": {
+    "ask": true,
+    "raid": true,
+    "council": true,
+    "devlog": true
+  }
+}

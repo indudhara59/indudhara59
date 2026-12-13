@@ -37,13 +37,18 @@ I'm **Indudhara Swamy Vivekananda**, a Master's student in Paderborn, Germany. I
 ## 🕹️ Arcade Agents
 
 <!-- ARCADE:AGENTS:START -->
+| Agent | What it does | Talk to it |
+|---|---|---|
+| 🛡️ **Aegis Guard** | Screens every message for prompt injection, jailbreaks and secret-extraction before any agent sees it | always on |
+
 ```text
-[BOOT] Neural Arcade agent grid ............ initialising
-[BOOT] Aegis Guard (input firewall) ........ pending
-[BOOT] Ask Indu-AI (AI twin) ............... pending
-[BOOT] Boss Raid Game Master ............... pending
-[BOOT] Code Council (multi-agent) .......... pending
-[BOOT] Dev-Log writer ...................... pending
+[AEGIS] status ONLINE   messages scanned     0   attacks blocked    0   model reviews    0
+```
+
+<sub>Click a button → a GitHub issue opens with a short form → submit it → an agent replies on the issue in about a minute and this README updates itself.</sub>
+
+```text
+[BOOT] Agents are coming online stage by stage...
 ```
 <!-- ARCADE:AGENTS:END -->
 

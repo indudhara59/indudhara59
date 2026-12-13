@@ -1,0 +1,10 @@
+"""Agent registry. Order here is the order on the README board."""
+
+from __future__ import annotations
+
+from .base import Agent, Context, Issue, Reply, Ticker
+
+AGENT_CLASSES: list[type[Agent]] = []
+TICKER_CLASSES: list[type[Ticker]] = []
+
+__all__ = ["Agent", "Context", "Issue", "Reply", "Ticker", "AGENT_CLASSES", "TICKER_CLASSES"]
