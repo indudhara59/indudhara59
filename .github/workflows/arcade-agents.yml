@@ -6,6 +6,12 @@ on:
   schedule:
     - cron: "23 */3 * * *"
   workflow_dispatch:
+    inputs:
+      command:
+        description: "run = normal run, ping = test the AI model only"
+        type: choice
+        options: [run, ping]
+        default: run
 
 permissions:
   contents: write
@@ -36,9 +42,11 @@ jobs:
       - name: Run agents
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python -m arcade run
+          COMMAND: ${{ inputs.command || 'run' }}
+        run: python -m arcade "$COMMAND"
 
       - name: Commit README and agent state
+        if: inputs.command != 'ping'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

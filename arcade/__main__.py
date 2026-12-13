@@ -16,8 +16,8 @@ from .store import Store
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="arcade", description="Neural Arcade agents")
-    parser.add_argument("command", choices=["run", "render"],
-                        help="run: tick agents, answer issues, redraw README; render: redraw only")
+    parser.add_argument("command", choices=["run", "render", "ping"],
+                        help="run: tick agents, answer issues, redraw README; render: redraw only; ping: test the model")
     parser.add_argument("--readme", type=Path, default=REPO_DIR / "README.md")
     args = parser.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
@@ -25,6 +25,9 @@ def main(argv: list[str] | None = None) -> int:
     config = load_config()
     ctx = Context(config=config, store=Store(), llm=LLM(config.model), gh=GitHub())
     arcade = Arcade(ctx, args.readme)
+    if args.command == "ping":
+        print(ctx.llm.chat("Reply with one short sentence.", "Say hello to the Neural Arcade.", max_tokens=40))
+        return 0
     if args.command == "render":
         arcade.render()
         ctx.store.save()

@@ -2,11 +2,15 @@
 
 from __future__ import annotations
 
+import logging
+
 from ..llm import LLMUnavailable
 from ..retrieval import Chunk, load_profile, repo_chunks, search
 from ..sanitize import handle, safe_inline
 from ..store import push_capped
 from .base import Agent, Issue, Reply
+
+log = logging.getLogger("arcade.ask")
 
 SYSTEM = """You are Indu-AI, the AI twin that lives in the GitHub profile README of
 Indudhara Swamy Vivekananda (GitHub: indudhara59). You answer visitors' questions
@@ -58,7 +62,8 @@ class AskAgent(Agent):
         try:
             answer = self.ctx.llm.chat(
                 SYSTEM, f"FACTS:\n{facts}\n\nQUESTION:\n<<<\n{text}\n>>>", max_tokens=400, temperature=0.3)
-        except LLMUnavailable:
+        except LLMUnavailable as err:
+            log.warning("ask: model unavailable (%s)", err)
             answer = self.fallback(hits)
 
         self.state["answered"] = self.state.get("answered", 0) + 1
