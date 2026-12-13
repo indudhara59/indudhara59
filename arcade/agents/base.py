@@ -78,6 +78,7 @@ class Agent:
     tagline = ""
     template = ""
     color = "7C3AED"
+    daily_limit: int | None = None  # extra per-player cap for expensive agents
 
     def __init__(self, ctx: Context) -> None:
         self.ctx = ctx
