@@ -50,8 +50,16 @@ class LLM:
             })
             try:
                 with urllib.request.urlopen(req, timeout=self.timeout) as resp:
-                    self.calls += 1
-                    return json.loads(resp.read())
+                    raw = resp.read()
+                    status, ctype = resp.status, resp.headers.get("Content-Type", "")
+                try:
+                    data = json.loads(raw)
+                except json.JSONDecodeError:
+                    log.warning("model returned non-JSON (HTTP %s, %s, %d bytes): %r",
+                                status, ctype, len(raw), raw[:300])
+                    raise
+                self.calls += 1
+                return data
             except urllib.error.HTTPError as err:
                 detail = err.read()[:300].decode("utf-8", "replace")
                 log.warning("model HTTP %s: %s", err.code, detail)
