@@ -7,6 +7,7 @@ workflow grants `models: read`, so no extra secret is needed.
 from __future__ import annotations
 
 import json
+import logging
 import os
 import re
 import time
@@ -14,6 +15,8 @@ import urllib.error
 import urllib.request
 
 ENDPOINT = "https://models.github.ai/inference/chat/completions"
+
+log = logging.getLogger("arcade.llm")
 
 
 class LLMUnavailable(RuntimeError):
@@ -50,6 +53,8 @@ class LLM:
                     self.calls += 1
                     return json.loads(resp.read())
             except urllib.error.HTTPError as err:
+                detail = err.read()[:300].decode("utf-8", "replace")
+                log.warning("model HTTP %s: %s", err.code, detail)
                 retryable = err.code == 429 or err.code >= 500
                 if not retryable or attempt == self.retries - 1:
                     raise LLMUnavailable(f"HTTP {err.code}") from err
@@ -77,6 +82,7 @@ class LLM:
         try:
             text = data["choices"][0]["message"]["content"] or ""
         except (KeyError, IndexError, TypeError) as err:
+            log.warning("unexpected model response: %s", json.dumps(data)[:300])
             raise LLMUnavailable("malformed response") from err
         if not text.strip():
             raise LLMUnavailable("empty response")
