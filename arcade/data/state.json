@@ -493,6 +493,31 @@
     ],
     "repos_day": "2026-12-13"
   },
+  "council": {},
+  "devlog": {
+    "day": "2026-12-13",
+    "lines": [
+      "[SHIPPED] Agentic-AI-Lab2: 7 commits this week",
+      "[SHIPPED] pader-city: 8 commits this week"
+    ],
+    "profile": {
+      "active": [
+        "Agentic-AI-Lab2",
+        "pader-city"
+      ],
+      "commits_week": 15,
+      "languages": {
+        "CSS": 2,
+        "HTML": 2,
+        "Java": 6,
+        "JavaScript": 9,
+        "Python": 9,
+        "TypeScript": 20
+      },
+      "repos": 63,
+      "stars": 0
+    }
+  },
   "guard": {
     "scanned": 1
   },
@@ -500,6 +525,7 @@
     "labels": [
       "aegis:blocked",
       "arcade:ask",
+      "arcade:council",
       "arcade:limit",
       "arcade:raid"
     ]

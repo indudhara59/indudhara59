@@ -41,6 +41,8 @@ I'm **Indudhara Swamy Vivekananda**, a Master's student in Paderborn, Germany. I
 |---|---|---|
 | 🤖 **Ask Indu-AI** | My AI twin. Ask about my projects, stack or whether I'm open to work | <a href="https://github.com/indudhara59/indudhara59/issues/new?template=ask.yml"><img src="https://img.shields.io/badge/ASK-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Open Ask Indu-AI"/></a> |
 | ⚔️ **Boss Raid** | A new production-bug boss every week. Attack it with your best debugging strategy | <a href="https://github.com/indudhara59/indudhara59/issues/new?template=raid.yml"><img src="https://img.shields.io/badge/RAID-DC2626?style=for-the-badge&logo=github&logoColor=white" alt="Open Boss Raid"/></a> |
+| 🧠 **Code Council** | Three AI engineers (Architect, Coder, Security Critic) debate your coding question | <a href="https://github.com/indudhara59/indudhara59/issues/new?template=council.yml"><img src="https://img.shields.io/badge/COUNCIL-059669?style=for-the-badge&logo=github&logoColor=white" alt="Open Code Council"/></a> |
+| 📰 **Dev-Log writer** | Reads my latest commits every night and writes the Mission Log below | runs on its own |
 | 🛡️ **Aegis Guard** | Screens every message for prompt injection, jailbreaks and secret-extraction before any agent sees it | always on |
 
 ```text
@@ -60,6 +62,9 @@ SYMPTOM : Cannot read properties of undefined (reading 'id')
 ██████████████████████████████  HP 1000/1000
 ```
 <sub>Two exceptions grow back for every one you catch.</sub>
+
+### 🧠 Code Council · 0 sessions held
+> The council chamber is empty. Bring it a coding question!
 <!-- ARCADE:AGENTS:END -->
 
 ---
@@ -176,11 +181,10 @@ Compares lunar landing sites and dates by Sun and Earth visibility above the rea
 
 <!-- ARCADE:DEVLOG:START -->
 ```text
-[ONLINE]  Building an LLM security gateway with an EU AI Act audit trail
-[ONLINE]  Recreating Paderborn as a 3D open world in the browser
-[ONLINE]  Researching transformer-assisted software refactoring
-[LOADING] AI agents for this README
+[SHIPPED] Agentic-AI-Lab2: 7 commits this week
+[SHIPPED] pader-city: 8 commits this week
 ```
+<sub>📰 Written by the Dev-Log agent from my public commits · last update 2026-12-13</sub>
 <!-- ARCADE:DEVLOG:END -->
 
 ---
@@ -202,8 +206,9 @@ Compares lunar landing sites and dates by Sun and Earth visibility above the rea
 <!-- ARCADE:STATS:START -->
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=indudhara59&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&bg_color=0D1117" alt="GitHub statistics"/>
-<img width="49%" src="https://streak-stats.demolab.com?user=indudhara59&theme=tokyonight&hide_border=true&background=0D1117" alt="Contribution streak"/>
+<img width="100%" src="./assets/arcade-telemetry.svg" alt="Neural Arcade telemetry: repositories, stars, languages and agent activity"/>
+
+<img width="60%" src="https://streak-stats.demolab.com?user=indudhara59&theme=tokyonight&hide_border=true&background=0D1117" alt="Contribution streak"/>
 
 </div>
 <!-- ARCADE:STATS:END -->
