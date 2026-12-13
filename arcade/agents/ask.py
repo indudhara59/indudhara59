@@ -48,7 +48,7 @@ class AskAgent(Agent):
             return
         keep = [
             {k: r.get(k) for k in ("name", "description", "language", "homepage", "html_url", "pushed_at")}
-            for r in repos if not r.get("fork") and not r.get("private") and r.get("name") != self.ctx.owner
+            for r in repos if self.ctx.config.repo_visible(r)
         ]
         self.state["repos"] = keep[:60]
         self.state["repos_day"] = self.ctx.today
