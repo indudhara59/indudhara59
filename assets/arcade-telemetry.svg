@@ -13,7 +13,7 @@
 </defs>
 <rect x="1.5" y="1.5" width="897" height="267" rx="16" fill="#0B1020" stroke="url(#bd)" stroke-width="3"/>
 <text x="40" y="46" class="h">NEURAL ARCADE · TELEMETRY</text><rect x="318" y="34" width="9" height="14" fill="#A78BFA" class="blink"/>
-<text x="860" y="46" class="s" text-anchor="end">updated 2026-12-14</text>
+<text x="860" y="46" class="s" text-anchor="end">updated 2026-12-15</text>
 <line x1="480" y1="70" x2="480" y2="240" stroke="#1E293B" stroke-width="2"/>
 <text x="40" y="92" class="v">38</text><text x="40" y="110" class="l">PUBLIC REPOS</text><text x="250" y="92" class="v">0</text><text x="250" y="110" class="l">STARS</text><text x="40" y="144" class="v">8</text><text x="40" y="162" class="l">COMMITS · 7 DAYS</text><text x="250" y="144" class="v">0</text><text x="250" y="162" class="l">QUESTIONS ANSWERED</text><text x="40" y="196" class="v">0</text><text x="40" y="214" class="l">COUNCIL SESSIONS</text><text x="250" y="196" class="v">0</text><text x="250" y="214" class="l">ATTACKS BLOCKED</text>
 <text x="520" y="76" class="l">LANGUAGES · BY REPOSITORY</text>
