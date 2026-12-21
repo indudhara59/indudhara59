@@ -308,11 +308,11 @@
         "pushed_at": "2026-03-24T23:31:54Z"
       }
     ],
-    "repos_day": "2026-12-20"
+    "repos_day": "2026-12-21"
   },
   "council": {},
   "devlog": {
-    "day": "2026-12-20",
+    "day": "2026-12-21",
     "lines": [
       "[ONLINE]  Quiet week on public repos: building in private",
       "[ONLINE]  Neural Arcade agents standing by"
@@ -345,13 +345,13 @@
   "raid": {
     "boss": {
       "defeated_by": null,
-      "error": "Cannot read properties of undefined (reading 'id')",
+      "error": "ModuleNotFoundError only in the Docker image",
       "hp": 1000,
-      "lore": "Two exceptions grow back for every one you catch.",
+      "lore": "Invincible on localhost, deadly everywhere else.",
       "max_hp": 1000,
-      "name": "Null Pointer Hydra",
-      "weakness": "testing",
-      "week": "2026-W51"
+      "name": "Works-On-My-Machine Golem",
+      "weakness": "isolation",
+      "week": "2026-W52"
     },
     "damage": {},
     "hits": []

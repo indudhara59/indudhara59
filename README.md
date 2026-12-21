@@ -54,13 +54,13 @@ I'm **Indudhara Swamy Vivekananda**, a Master's student in Paderborn, Germany. I
 ### 🤖 Ask Indu-AI · 0 questions answered
 > No questions yet. Be the first player to ask something!
 
-### ⚔️ Boss Raid · 2026-W51
+### ⚔️ Boss Raid · 2026-W52
 ```text
-BOSS    : Null Pointer Hydra
-SYMPTOM : Cannot read properties of undefined (reading 'id')
+BOSS    : Works-On-My-Machine Golem
+SYMPTOM : ModuleNotFoundError only in the Docker image
 ██████████████████████████████  HP 1000/1000
 ```
-<sub>Two exceptions grow back for every one you catch.</sub>
+<sub>Invincible on localhost, deadly everywhere else.</sub>
 
 ### 🧠 Code Council · 0 sessions held
 > The council chamber is empty. Bring it a coding question!
@@ -183,7 +183,7 @@ Compares lunar landing sites and dates by Sun and Earth visibility above the rea
 [ONLINE]  Quiet week on public repos: building in private
 [ONLINE]  Neural Arcade agents standing by
 ```
-<sub>📰 Written by the Dev-Log agent from my public commits · last update 2026-12-20</sub>
+<sub>📰 Written by the Dev-Log agent from my public commits · last update 2026-12-21</sub>
 <!-- ARCADE:DEVLOG:END -->
 
 ---
