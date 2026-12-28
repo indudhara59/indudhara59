@@ -308,11 +308,11 @@
         "pushed_at": "2026-03-24T23:31:54Z"
       }
     ],
-    "repos_day": "2026-12-27"
+    "repos_day": "2026-12-28"
   },
   "council": {},
   "devlog": {
-    "day": "2026-12-27",
+    "day": "2026-12-28",
     "lines": [
       "[ONLINE]  Quiet week on public repos: building in private",
       "[ONLINE]  Neural Arcade agents standing by"
@@ -345,13 +345,13 @@
   "raid": {
     "boss": {
       "defeated_by": null,
-      "error": "ModuleNotFoundError only in the Docker image",
+      "error": "Main branch fails to build after three merges",
       "hp": 1000,
-      "lore": "Invincible on localhost, deadly everywhere else.",
+      "lore": "Its tentacles reach every file touched this sprint.",
       "max_hp": 1000,
-      "name": "Works-On-My-Machine Golem",
-      "weakness": "isolation",
-      "week": "2026-W52"
+      "name": "Merge Conflict Kraken",
+      "weakness": "review",
+      "week": "2026-W53"
     },
     "damage": {},
     "hits": []
